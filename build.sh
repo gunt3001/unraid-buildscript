@@ -121,7 +121,7 @@ do_copy_bzroot(){
 
 do_extract_bzroot(){
   rm -rf $D/bzroot; mkdir $D/bzroot; cd $D/bzroot
-  xzcat ${BZROOT} | cpio -i -d -H newc --no-absolute-filenames
+  lzma ${BZROOT} | cpio -i -d -H newc --no-absolute-filenames
 }
 
 do_copy_modules(){
